@@ -29,7 +29,13 @@ https://earthdatascience.org/courses/use-data-open-source-python/intro-to-apis/i
 
 #%% #################
 
+# However, the JSON structure can also be nested using square brackets to indicate an array that contains a group of objects, like this:
 
+{"students":[
+    { "firstName":"Serena", "lastName":"Williams" },
+    { "firstName":"Boe", "lastName":"Diddly" },
+    { "firstName":"Al", "lastName":"Gore" }
+]}
 
 #%% #################
 
